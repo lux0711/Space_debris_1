@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 8080",
+    "train": "python3 lstm.py"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "satellite.js": "^5.0.0"
+  }
+}

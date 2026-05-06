@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>majorproj earth</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden; /* Prevents scrollbars */
+        }
+        canvas {
+            display: block; /* Ensures the canvas fills the screen without gaps */
+        }
+    </style>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+                "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+            }
+        }
+    </script>
+    <!-- Load PapaParse library from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+</head>
+<body>
+    <!-- Load main JavaScript file (make sure the path is correct) -->
+    <script type="module" src="index.js"></script>
+
+    <!-- Error message in case CSV fails to load -->
+    <noscript>
+        <h2>JavaScript is required to run this application.</h2>
+    </noscript>
+</body>
+</html>

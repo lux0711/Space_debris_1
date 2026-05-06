@@ -1,0 +1,8 @@
+{
+  "name": "threejs-earth-main",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 5173",
+    "train": "python3 lstm.py"
+  }
+}

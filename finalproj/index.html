@@ -1,0 +1,124 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>majorproj earth</title>
+    <style>
+      body {
+        margin: 0;
+      }
+    </style>
+    <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+        }
+			}
+		</script>
+  </head>
+  <body>
+    <script type="module" src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>space trash debris</title>
+  <style>
+    body {
+      margin: 0;
+    }
+  </style>
+
+  <!-- <script src="//unpkg.com/three"></script> -->
+  <!-- <script src="//unpkg.com/three/examples/js/controls/TrackballControls.js"></script> -->
+  <!-- <script src="//unpkg.com/three-globe"></script> -->
+  <!--<script src="../../dist/three-globe.js"></script>-->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+        "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/",
+        "satellite.js": "./node_modules/satellite.js/dist/satellite.es.js"
+      }
+    }
+  </script>
+  <!--
+    <link rel="modulepreload" href="/assets/vendor.766dc2a1.js">
+    <link rel="stylesheet" href="/assets/index.bb24e853.css">
+  -->
+  </head>
+
+<body>
+  <script type="module" src="index.js"></script>
+
+  <div class="left-controls">
+    <div class="control">
+      <label>Size</label>
+      <select id="filter_size">
+        <option value="ALL">ALL</option>
+        <option value="SMALL">SMALL (&lt; 0.1m²)</option>
+        <option value="MEDIUM">MEDIUM (0.1m² – 1m²)</option>
+        <option value="LARGE">LARGE (&gt; 1m²)</option>
+    </select>
+    
+    </div>
+    <div class="control">
+      <label>Object Type</label>
+      <select id="filter_object_type">
+        <option value="ALL">ALL</option>
+        <option value="PAYLOAD">PAYLOAD</option>
+        <option value="DEBRIS">DEBRIS</option>
+        <option value="ROCKET BODY">ROCKET BODY</option>
+        <option value="TBA">TBA</option>
+      </select>
+    </div>
+    <div class="control">
+      <label>Country Origin</label>
+      <select id="filter_country"></select>
+    </div>
+    <div class="control">
+      <label>LSTM prediction day <span id="pred_day_label">0</span></label>
+      <input type="range" id="pred_day" min="0" max="29" value="0" style="width: 100%" />
+    </div>
+
+    <div class="control" style="font-size: 12px; line-height: 1.6">
+      <span style="opacity: 0.85">Debris</span>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
+        <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#ff1a1a;vertical-align:middle;margin-right:4px"></span>LARGE</span>
+        <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#16a34a;vertical-align:middle;margin-right:4px"></span>MEDIUM</span>
+        <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#1e6bff;vertical-align:middle;margin-right:4px"></span>SMALL</span>
+      </div>
+    </div>
+
+    <div class="alert hidden">
+
+    </div>
+
+  </div>
+  <!-- <div class="controls">
+    <div>
+    </div>
+    <div>
+      <button class="btn" id="test">SIMULATE</button>
+      <button class="btn">PROBABILITIES</button>
+      <button class="btn">COLLISION</button>
+    </div>
+  </div> -->
+  <div class="console console1"></div>
+  <div class="console console2"></div>
+
+  <div id="globeViz"></div>
+  
+</body>
+
+</html> 

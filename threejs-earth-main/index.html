@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>majorproj earth</title>
+    <style>
+      body {
+        margin: 0;
+      }
+    </style>
+    <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+        }
+			}
+		</script>
+  </head>
+  <body>
+    <div
+      id="ui"
+      style="
+        position: fixed;
+        left: 12px;
+        top: 12px;
+        z-index: 10;
+        color: #eee;
+        font: 14px/1.4 system-ui, sans-serif;
+        background: rgba(0, 0, 0, 0.55);
+        padding: 10px 12px;
+        border-radius: 8px;
+        max-width: min(420px, 92vw);
+      "
+    >
+      <div id="status-text">Loading…</div>
+      <label style="display: block; margin-top: 10px">
+        Prediction day <span id="day-label">0</span>
+        <input type="range" id="day-slider" min="0" max="29" value="0" style="width: 100%" />
+      </label>
+      <p style="margin: 8px 0 0; font-size: 12px; opacity: 0.85">
+        Serve this folder over HTTP (e.g. <code>npm start</code>). Place
+        <code>predicted_positions.json</code> next to this file (copy from
+        <code>finalproj/</code> after training).
+      </p>
+    </div>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
